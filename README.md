@@ -9,7 +9,7 @@ https://instantusername.com/
 https://namechk.com/
 https://thatsthem.com/
 https://namecheckup.com/
-usersearch.org
+https://usersearch.com/
 
 
 
